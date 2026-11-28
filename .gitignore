@@ -1,0 +1,34 @@
+
+
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment and Secrets
+.env
+.streamlit/secrets.toml
+
+# Vector Database
+vector_store/
+
+# Restricted Employee Reviews
+data/restricted_reviews/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+# Local Database
+database/
+
+# Employee Datasets
+data/employees.csv
+data/employees_with_work_mode.xlsx
+data/employees_with_work_mode_Dashboard.xlsx
+
+# Temporary Excel Files
+~$*.xlsx
