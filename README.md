@@ -140,85 +140,37 @@ The RAG pipeline consists of:
 
 ## Project Structure
 
-
-
 ```text
-
 Smart-HR-Assistant/
-
-â”‚
-
-â”œâ”€â”€ app.py
-
-â”œâ”€â”€ requirements.txt
-
-â”œâ”€â”€ README.md
-
-â”œâ”€â”€ .gitignore
-
-â”‚
-
-â”œâ”€â”€ Analysis/
-
-â”‚
-
-â”œâ”€â”€ data/
-
-â”‚   â”œâ”€â”€ employees.csv
-
-â”‚   â”œâ”€â”€ employees_with_work_mode.xlsx
-
-â”‚   â”œâ”€â”€ employees_with_work_mode_Dashboard.xlsx
-
-â”‚   â””â”€â”€ policies/
-
-â”‚       â”œâ”€â”€ code_of_conduct.pdf
-
-â”‚       â”œâ”€â”€ hardware_stipends.pdf
-
-â”‚       â”œâ”€â”€ Leave_Policy.pdf
-
-â”‚       â””â”€â”€ remote_work_policy.pdf
-
-â”‚
-
-â”œâ”€â”€ database/
-
-â”‚   â””â”€â”€ hr_database.db
-
-â”‚
-
-â”œâ”€â”€ scripts/
-
-â”‚   â”œâ”€â”€ ingestion.py
-
-â”‚   â”œâ”€â”€ retrieval.py
-
-â”‚   â”œâ”€â”€ generation.py
-
-â”‚   â”œâ”€â”€ setup_database.py
-
-â”‚   â”œâ”€â”€ populate_database.py
-
-â”‚   â””â”€â”€ create_users_table.py
-
-â”‚
-
-â”œâ”€â”€ screenshot/
-
-â”‚
-
-â””â”€â”€ vector_store/
-
-&#x20;   â””â”€â”€ hr_policies/
-
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── .vscode/
+│
+├── Analysis/
+│
+├── data/
+│   └── policies/
+│       ├── code_of_conduct.pdf
+│       ├── hardware_stipends.pdf
+│       ├── Leave_Policy.pdf
+│       └── remote_work_policy.pdf
+│
+├── screenshot/
+│
+└── scripts/
+    ├── ingestion.py
+    ├── retrieval.py
+    ├── generation.py
+    ├── setup_database.py
+    ├── populate_database.py
+    └── create_users_table.py
 ```
 
-
-
-**Note:** The `vector_store/` directory is generated locally and can be rebuilt from the original policy PDF files.
-
-
+**Note:** Employee datasets, the SQLite database, and the persistent vector store are excluded from version control. They are generated or prepared locally during project setup.
 
 ## Installation and Setup
 
